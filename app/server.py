@@ -502,7 +502,8 @@ class H(BaseHTTPRequestHandler):
                 return self.send(400, {"error": "업데이트를 받지 못했어요.\n" + (r.stderr or r.stdout)[-400:]})
             UPD.update(behind=0, log=[])
             self.send(200, {"ok": True})
-            threading.Thread(target=restart_server).start()
+            # 요청 처리 스레드는 daemon 이라 그대로 두면 새 서버를 띄우기 전에 같이 꺼진다
+            threading.Thread(target=restart_server, daemon=False).start()
             return
         if self.path == "/api/reindex":
             jid = uuid.uuid4().hex[:8]
