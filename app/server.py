@@ -24,6 +24,9 @@ DATA = ROOT / "data"
 UPLOADS = ROOT / "uploads"   # 이미지 검색용 임시 파일 (검색이 끝나면 지움)
 PORT = 8765
 RESULTS.mkdir(exist_ok=True)
+# 방금 설치한 Claude Code / npm 프로그램이 PATH 에 아직 안 잡혀 있어도 찾을 수 있게
+os.environ["PATH"] = os.pathsep.join([os.environ.get("PATH", ""), str(Path.home() / ".local" / "bin"),
+                                      os.path.join(os.environ.get("APPDATA", ""), "npm")])
 
 JOBS = {}          # id -> {status, slug, error, started, log}
 _titles = {}       # video id -> title
@@ -497,9 +500,10 @@ class H(BaseHTTPRequestHandler):
         if self.path == "/api/update":
             if any(j["status"] == "running" for j in JOBS.values()):
                 return self.send(400, {"error": "검색이나 영상 받기가 끝난 뒤에 업데이트해 주세요."})
-            r = git("pull", "--ff-only", "--autostash", "-q", timeout=120)
-            if r.returncode != 0:
-                return self.send(400, {"error": "업데이트를 받지 못했어요.\n" + (r.stderr or r.stdout)[-400:]})
+            try:
+                updater.apply()
+            except Exception as e:
+                return self.send(400, {"error": f"업데이트를 받지 못했어요.\n{str(e)[-400:]}"})
             UPD.update(behind=0, log=[])
             self.send(200, {"ok": True})
             # 요청 처리 스레드는 daemon 이라 그대로 두면 새 서버를 띄우기 전에 같이 꺼진다
@@ -548,26 +552,18 @@ def watchdog(srv):
 
 
 # ---------------------------------------------------------------------------
-# 자동 업데이트: GitHub 저장소에 새 버전이 올라오면 앱 화면에 알려 주고, 누르면 받아서 서버를 다시 켠다.
-REPO_URL = "https://github.com/tmdrbs1591/effect-reference"
-UPD = {"behind": 0, "log": [], "checked": 0, "busy": False, "enabled": False}
+# 자동 업데이트: 새 버전이 올라오면 앱 화면에 알려 주고, 누르면 받아서 서버를 다시 켠다. (실제 작업은 updater.py)
+sys.path.insert(0, str(APP))  # 내장 Python 은 스크립트 폴더를 자동으로 경로에 넣지 않음
+import updater  # noqa: E402
+
+UPD = {"behind": 0, "log": [], "checked": 0, "busy": False, "enabled": True}
 SRV = [None]
 _NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
 
-def git(*args, timeout=30):
-    return subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True, encoding="utf-8",
-                          errors="replace", timeout=timeout, creationflags=_NOWIN,
-                          env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
-
-
 def check_update():
     try:
-        if (ROOT / ".git").exists() and shutil.which("git") and git("fetch", "-q", timeout=40).returncode == 0:
-            r = git("rev-list", "--count", "HEAD..@{u}")
-            UPD["behind"] = int(r.stdout.strip() or 0) if r.returncode == 0 else 0
-            UPD["log"] = git("log", "--format=%s", "-n", "5", "HEAD..@{u}").stdout.strip().splitlines() if UPD["behind"] else []
-            UPD["enabled"] = True
+        UPD.update(updater.check())
     except Exception:
         pass
     UPD["checked"] = time.time()

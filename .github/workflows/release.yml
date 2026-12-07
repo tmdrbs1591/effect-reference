@@ -1,5 +1,5 @@
-# main 에 올릴 때마다 설치용 zip 을 만들어 새 릴리즈로 올린다.
-# 다운로드 링크는 항상 최신: https://github.com/tmdrbs1591/effect-reference/releases/latest/download/EffectReference.zip
+# main 에 올릴 때마다 설치 파일을 만들어 새 릴리즈로 올린다.
+# 동료에게 줄 링크(항상 최신): https://github.com/tmdrbs1591/effect-reference/releases/latest/download/EffectReference-Setup.bat
 name: release
 
 on:
@@ -17,22 +17,32 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Build zip
-        run: git archive --format=zip --prefix=EffectReference/ -o EffectReference.zip HEAD
+        env:
+          TAG: v1.0.${{ github.run_number }}
+        run: |
+          python3 - <<'EOF'
+          import os, subprocess, zipfile
+          files = [f for f in subprocess.check_output(["git", "ls-files", "-z"]).decode("utf-8").split("\0") if f]
+          with zipfile.ZipFile("EffectReference.zip", "w", zipfile.ZIP_DEFLATED) as z:
+              for f in files:
+                  if not f.startswith((".github/", "installer/")):
+                      z.write(f, "EffectReference/" + f)
+              z.writestr("EffectReference/VERSION", os.environ["TAG"])
+          EOF
+          cp installer/EffectReference-Setup.bat .
 
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
+          TAG: v1.0.${{ github.run_number }}
         run: |
-          TAG="v1.0.${{ github.run_number }}"
           {
             echo "## 바뀐 점"
             echo "- $(git log -1 --format=%s)"
             echo
             echo "## 설치"
-            echo "1. 아래 **EffectReference.zip** 을 받아 압축을 풀어요."
-            echo "2. 폴더 안의 **SETUP.bat** 을 더블클릭하면 바탕화면에 아이콘이 생겨요."
+            echo "**EffectReference-Setup.bat** 을 받아서 실행하면 끝이에요. 설치부터 앱 실행까지 자동으로 돼요."
             echo
-            echo "이미 설치했다면 받을 필요 없어요. 앱을 켤 때 자동으로 업데이트돼요 (Git 필요)."
-            echo "준비할 프로그램(Python, AI 프로그램, Git)은 저장소 첫 화면 안내를 보세요."
+            echo "이미 설치했다면 받을 필요 없어요. 앱을 켤 때 자동으로 업데이트돼요."
           } > notes.md
-          gh release create "$TAG" EffectReference.zip --title "이펙트 레퍼런스 $TAG" --notes-file notes.md --latest
+          gh release create "$TAG" EffectReference-Setup.bat EffectReference.zip --title "이펙트 레퍼런스 $TAG" --notes-file notes.md --latest

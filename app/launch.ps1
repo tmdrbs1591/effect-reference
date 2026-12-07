@@ -1,31 +1,35 @@
-# Effect Reference app launcher: start the local server if needed, then open an app window.
+# Effect Reference app launcher: update if a new version is out, start the local server, open the app window.
 $root = Split-Path -Parent $PSScriptRoot
 $url = "http://127.0.0.1:8765"
+$env:PATH = "$env:PATH;$env:USERPROFILE\.local\bin;$env:APPDATA\npm"
 
 function Test-Server {
     try { Invoke-WebRequest -UseBasicParsing -TimeoutSec 1 "$url/api/ping" | Out-Null; return $true } catch { return $false }
 }
+function Find-Python($exe) {
+    if (Test-Path "$root\python\$exe") { return "$root\python\$exe" }   # built-in Python (normal install)
+    $c = Get-Command $exe -ErrorAction SilentlyContinue | Where-Object { $_.Source -notmatch "WindowsApps" } | Select-Object -First 1
+    if ($c) { return $c.Source }
+    return $null
+}
+$py = Find-Python "python.exe"
+$pyw = Find-Python "pythonw.exe"
+if (-not $pyw) { $pyw = $py }
+if (-not $py) { Add-Type -AssemblyName PresentationFramework; [System.Windows.MessageBox]::Show("Python not found. Run SETUP.bat again."); exit 1 }
 
-# Auto-update: pull the latest version from GitHub (15s max; skipped silently when offline or git is missing).
-$git = (Get-Command git -ErrorAction SilentlyContinue).Source
-if ($git -and (Test-Path "$root\.git")) {
-    $env:GIT_TERMINAL_PROMPT = "0"
-    $before = & $git -C $root rev-parse HEAD 2>$null
-    $p = Start-Process -FilePath $git -ArgumentList "-C `"$root`" pull --ff-only --autostash -q" -WindowStyle Hidden -PassThru
-    if (-not $p.WaitForExit(15000)) { try { $p.Kill() } catch {} }
-    $after = & $git -C $root rev-parse HEAD 2>$null
-    if ($before -ne $after -and (Test-Server)) {
-        # New version: stop the old server so the new code is used.
-        $old = (Get-NetTCPConnection -LocalPort 8765 -State Listen -ErrorAction SilentlyContinue).OwningProcess
-        if ($old) { Stop-Process -Id $old -Force -ErrorAction SilentlyContinue; Start-Sleep -Milliseconds 500 }
-    }
+# Auto-update (20s max; skipped silently when offline).
+$mark = "$root\app\.updated"
+Remove-Item $mark -ErrorAction SilentlyContinue
+$p = Start-Process -FilePath $py -ArgumentList "`"$root\app\updater.py`" apply-if-newer" -WorkingDirectory $root -WindowStyle Hidden -PassThru
+if (-not $p.WaitForExit(20000)) { try { $p.Kill() } catch {} }
+if ((Test-Path $mark) -and (Test-Server)) {
+    # New version: stop the old server so the new code is used.
+    $old = (Get-NetTCPConnection -LocalPort 8765 -State Listen -ErrorAction SilentlyContinue).OwningProcess
+    if ($old) { Stop-Process -Id $old -Force -ErrorAction SilentlyContinue; Start-Sleep -Milliseconds 500 }
 }
 
 if (-not (Test-Server)) {
-    $py = (Get-Command pythonw -ErrorAction SilentlyContinue).Source
-    if (-not $py) { $py = (Get-Command python -ErrorAction SilentlyContinue).Source }
-    if (-not $py) { Add-Type -AssemblyName PresentationFramework; [System.Windows.MessageBox]::Show("Python not found."); exit 1 }
-    Start-Process -FilePath $py -ArgumentList "`"$root\app\server.py`"" -WorkingDirectory $root -WindowStyle Hidden
+    Start-Process -FilePath $pyw -ArgumentList "`"$root\app\server.py`"" -WorkingDirectory $root -WindowStyle Hidden
     for ($i = 0; $i -lt 40; $i++) { if (Test-Server) { break }; Start-Sleep -Milliseconds 250 }
 }
 

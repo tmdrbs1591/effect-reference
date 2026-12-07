@@ -5,3 +5,6 @@ uploads/
 __pycache__/
 *.pyc
 .claude/settings.local.json
+python/
+app/.updated
+VERSION
