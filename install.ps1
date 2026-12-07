@@ -17,11 +17,11 @@ if ($git -and (Test-Path "$dest\.git")) {
     $zip = Join-Path $env:TEMP "effect-reference.zip"
     $tmp = Join-Path $env:TEMP "effect-reference-unzip"
     [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-    Invoke-WebRequest -UseBasicParsing "$repo/archive/refs/heads/main.zip" -OutFile $zip
+    Invoke-WebRequest -UseBasicParsing "$repo/releases/latest/download/EffectReference.zip" -OutFile $zip
     if (Test-Path $tmp) { Remove-Item -Recurse -Force $tmp }
     Expand-Archive $zip $tmp
     New-Item -ItemType Directory -Force $dest | Out-Null
-    Copy-Item -Recurse -Force "$tmp\effect-reference-main\*" $dest
+    Copy-Item -Recurse -Force "$tmp\EffectReference\*" $dest
     Remove-Item -Recurse -Force $tmp, $zip
 }
 Write-Host "Done. Running setup ..."

@@ -24,8 +24,9 @@ irm https://raw.githubusercontent.com/tmdrbs1591/effect-reference/main/install.p
 
 `내 사용자 폴더\EffectReference` 에 설치되고, 바탕화면에 **이펙트 레퍼런스** 아이콘이 생겨요.
 
-**방법 B. 압축 파일로 설치**
-1. [여기를 눌러 다운로드](https://github.com/tmdrbs1591/effect-reference/archive/refs/heads/main.zip)
+**방법 B. 릴리즈에서 받아 설치**
+1. [최신 릴리즈](https://github.com/tmdrbs1591/effect-reference/releases/latest) 에서 **EffectReference.zip** 다운로드
+   ([바로 받기](https://github.com/tmdrbs1591/effect-reference/releases/latest/download/EffectReference.zip))
 2. 압축을 원하는 곳에 풀기 (다운로드 폴더 안에서 바로 실행하지 말고 꼭 풀어 주세요)
 3. 폴더 안의 `SETUP.bat` 더블클릭 → 바탕화면에 아이콘 생성
 

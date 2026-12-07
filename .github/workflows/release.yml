@@ -1,0 +1,38 @@
+# main 에 올릴 때마다 설치용 zip 을 만들어 새 릴리즈로 올린다.
+# 다운로드 링크는 항상 최신: https://github.com/tmdrbs1591/effect-reference/releases/latest/download/EffectReference.zip
+name: release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build zip
+        run: git archive --format=zip --prefix=EffectReference/ -o EffectReference.zip HEAD
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v1.0.${{ github.run_number }}"
+          {
+            echo "## 바뀐 점"
+            echo "- $(git log -1 --format=%s)"
+            echo
+            echo "## 설치"
+            echo "1. 아래 **EffectReference.zip** 을 받아 압축을 풀어요."
+            echo "2. 폴더 안의 **SETUP.bat** 을 더블클릭하면 바탕화면에 아이콘이 생겨요."
+            echo
+            echo "이미 설치했다면 받을 필요 없어요. 앱을 켤 때 자동으로 업데이트돼요 (Git 필요)."
+            echo "준비할 프로그램(Python, AI 프로그램, Git)은 저장소 첫 화면 안내를 보세요."
+          } > notes.md
+          gh release create "$TAG" EffectReference.zip --title "이펙트 레퍼런스 $TAG" --notes-file notes.md --latest
