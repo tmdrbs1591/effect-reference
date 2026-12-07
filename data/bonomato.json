@@ -1,0 +1,79 @@
+{
+ "channel": "UCRM1oLxQnO3KMJa7wDU3b-A",
+ "title": "보노마토",
+ "videos": {
+  "P2zmVEoIn-0": {
+   "id": "P2zmVEoIn-0",
+   "title": "원신 평타 모음 - 활, 법구, 대검",
+   "published": "2024-09-15",
+   "chapters": [],
+   "description": ""
+  },
+  "DGF4dzhqHsM": {
+   "id": "DGF4dzhqHsM",
+   "title": "원신 평타 모음 - 장병기",
+   "published": "2024-09-15",
+   "chapters": [],
+   "description": ""
+  },
+  "ki4LMj_4zzA": {
+   "id": "ki4LMj_4zzA",
+   "title": "원신 평타 모음 - 한손검",
+   "published": "2024-09-15",
+   "chapters": [],
+   "description": ""
+  },
+  "ge4qEJ2e4EM": {
+   "id": "ge4qEJ2e4EM",
+   "title": "타탈 궁 60만",
+   "published": "2024-02-25",
+   "chapters": [],
+   "description": ""
+  },
+  "otcS4ESaNP0": {
+   "id": "otcS4ESaNP0",
+   "title": "원신 캐릭터 원소별 궁 3인칭 모음 (1.0~4.4)",
+   "published": "2024-02-22",
+   "chapters": [],
+   "description": ""
+  },
+  "0VvS25IUyg4": {
+   "id": "0VvS25IUyg4",
+   "title": "라이덴 쇼군 궁 3인칭",
+   "published": "2024-02-18",
+   "chapters": [],
+   "description": ""
+  },
+  "QR8IMUjB_is": {
+   "id": "QR8IMUjB_is",
+   "title": "방랑자 궁 3인칭",
+   "published": "2024-02-18",
+   "chapters": [],
+   "description": ""
+  },
+  "NT6AxlMYB9Q": {
+   "id": "NT6AxlMYB9Q",
+   "title": "타탈 근접궁 3인칭 시점",
+   "published": "2024-02-18",
+   "chapters": [],
+   "description": ""
+  },
+  "pEcHdcVO1jA": {
+   "id": "pEcHdcVO1jA",
+   "title": "카미사토 아야토 궁 3인칭",
+   "published": "2024-02-18",
+   "chapters": [],
+   "description": ""
+  },
+  "XjniOhYLRVc": {
+   "id": "XjniOhYLRVc",
+   "title": "카미사토 아야카 궁 3인칭",
+   "published": "2024-02-18",
+   "chapters": [],
+   "description": ""
+  }
+ },
+ "include": "평타|궁|스킬|이펙트",
+ "exclude": "음성|스토리",
+ "game": "원신(Genshin Impact) 원소별 궁극기·평타 모음. 챕터가 캐릭터 이름"
+}

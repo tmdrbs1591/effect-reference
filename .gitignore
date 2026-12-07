@@ -1,0 +1,7 @@
+# 개인 파일 — 저장소에 올리지 않음
+.env
+results/
+uploads/
+__pycache__/
+*.pyc
+.claude/settings.local.json

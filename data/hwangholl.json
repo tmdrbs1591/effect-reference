@@ -1,0 +1,760 @@
+{
+ "channel": "UCC6_7tAXA0GEoGWC1vkNgyA",
+ "title": "황홀",
+ "videos": {
+  "F1M2Ym-DuAQ": {
+   "id": "F1M2Ym-DuAQ",
+   "title": "[명조] 3.0 to 3.7버전 모든 캐릭터 스킬 이펙트 모음",
+   "published": "2026-10-23",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "전도 방랑자 (Electro Rover)"
+    },
+    {
+     "t": 28,
+     "label": "린네 (Lynae)"
+    },
+    {
+     "t": 63,
+     "label": "모니에 (Mornye)"
+    },
+    {
+     "t": 90,
+     "label": "에이메스 (Aemeath)"
+    },
+    {
+     "t": 142,
+     "label": "루크 · 헤르센 (Luuk Herssen)"
+    },
+    {
+     "t": 185,
+     "label": "시그리카 (Sigrika)"
+    },
+    {
+     "t": 226,
+     "label": "히유키 (Hiyuki)"
+    },
+    {
+     "t": 295,
+     "label": "데니아 (Denia)"
+    },
+    {
+     "t": 344,
+     "label": "레베카 (Rebecca)"
+    },
+    {
+     "t": 391,
+     "label": "루시 (Lucy)"
+    },
+    {
+     "t": 420,
+     "label": "루실라 (Lucilla)"
+    },
+    {
+     "t": 453,
+     "label": "양양 · 현령 (Yangyang Xuanling)"
+    },
+    {
+     "t": 490,
+     "label": "수수 (Suisui)"
+    },
+    {
+     "t": 522,
+     "label": "청초 (Qingxiao)"
+    },
+    {
+     "t": 566,
+     "label": "경연 (Jingran)"
+    },
+    {
+     "t": 604,
+     "label": "여우의 별자리 (Hsin)"
+    },
+    {
+     "t": 664,
+     "label": "쇄명 (Suoming)"
+    }
+   ],
+   "description": "주인공\n00:00 전도 방랑자 (Electro Rover)\n\n5성 픽업 \n00:28 린네 (Lynae)\n01:03 모니에 (Mornye)\n01:30 에이메스 (Aemeath)\n02:22 루크 · 헤르센 (Luuk Herssen)\n03:05 시그리카 (Sigrika)\n03:46 히유키 (Hiyuki)\n04:55 데니아 (Denia)\n05:44 레베카 (Rebecca)\n06:31 루시 (Lucy)\n07:00 루실라 (Lucilla)\n07:33 양양 · 현령 (Yangyang Xuanling)\n08:10 수수 (Suisui)\n08:42 청초 (Qingxiao)\n09:26 경연 (Jingran)\n10:04 여우의 별자리 (Hsin)\n11:04 쇄명 (Suoming)\n\n* BGM :\n1. Catch Me If You"
+  },
+  "DFLDfEUr-d4": {
+   "id": "DFLDfEUr-d4",
+   "title": "[명조] 3.1버전 4코스트 에코 이펙트 모음",
+   "published": "2026-02-22",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "크라운리스 (Crownless)"
+    },
+    {
+     "t": 6,
+     "label": "악몽 · 크라운리스 (Nightmare · Crownless)"
+    },
+    {
+     "t": 10,
+     "label": "천둥의 비늘 (Tempest Mephis)"
+    },
+    {
+     "t": 15,
+     "label": "악몽 · 천둥의 비늘 (Nightmare · Tempest Mephis)"
+    },
+    {
+     "t": 23,
+     "label": "뇌운의 비늘 (Thundering Mephis)"
+    },
+    {
+     "t": 31,
+     "label": "악몽 · 뇌운의 비늘 (Nightmare · Thundering Mephis)"
+    },
+    {
+     "t": 36,
+     "label": "지옥불 기사 (Inferno Rider)"
+    },
+    {
+     "t": 42,
+     "label": "악몽 · 지옥불 기사 (Nightmare · Inferno Rider)"
+    },
+    {
+     "t": 57,
+     "label": "폭주의 고릴라 (Feilian Beringal)"
+    },
+    {
+     "t": 61,
+     "label": "악몽 · 폭주의 고릴라 (Nightmare · Feilian Beringal)"
+    },
+    {
+     "t": 71,
+     "label": "애곡하는 아익스 (Mourning Aix)"
+    },
+    {
+     "t": 76,
+     "label": "악몽 · 애곡하는 아익스 (Nightmare · Mourning Aix)"
+    },
+    {
+     "t": 81,
+     "label": "음험한 백로 (Impermanence Heron)"
+    },
+    {
+     "t": 93,
+     "label": "악몽 · 음험한 백로 (Nightmare · Impermanence Heron)"
+    },
+    {
+     "t": 98,
+     "label": "반디의 군세 (Lampylumen Myriad)"
+    },
+    {
+     "t": 105,
+     "label": "악몽 · 반디의 군세 (Nightmare · Lampylumen Myriad)"
+    },
+    {
+     "t": 112,
+     "label": "돌아갈 곳이 없는 오류 (Fallacy of No Return)"
+    },
+    {
+     "t": 125,
+     "label": "로렐라이 (Lorelei)"
+    },
+    {
+     "t": 130,
+     "label": "이성(異性) 무장 (Sentry Construct)"
+    },
+    {
+     "t": 142,
+     "label": "탄식의 고룡 (Dragon of Dirge)"
+    },
+    {
+     "t": 151,
+     "label": "영광의 사자 (Lioness of Glory)"
+    },
+    {
+     "t": 158,
+     "label": "악몽 · 켈피 (Nightmare · Kelpie)"
+    },
+    {
+     "t": 163,
+     "label": "펜리코 (Fenrico)"
+    },
+    {
+     "t": 168,
+     "label": "거짓의 신왕 (The False Sovereign)"
+    },
+    {
+     "t": 173,
+     "label": "바다의 여인 (Lady of the Sea)"
+    },
+    {
+     "t": 178,
+     "label": "하이와티아 (Hyvatia)"
+    },
+    {
+     "t": 185,
+     "label": "리액터 허스크 (Reactor Husk)"
+    },
+    {
+     "t": 190,
+     "label": "이름없는 탐색자 (Nameless Explorer)"
+    },
+    {
+     "t": 195,
+     "label": "타종 거북이 (Bell-Borne Geochelone)"
+    },
+    {
+     "t": 199,
+     "label": "무망자 (Dreamless)"
+    },
+    {
+     "t": 203,
+     "label": "용의 별자리 (Jué)"
+    },
+    {
+     "t": 210,
+     "label": "헤카테 (Hecate)"
+    },
+    {
+     "t": 215,
+     "label": "악몽 · 헤카테 (Nightmare · Hecate)"
+    },
+    {
+     "t": 219,
+     "label": "플뢰르 드 리스 (Fleur De Lys)"
+    },
+    {
+     "t": 225,
+     "label": "공명의 메아리 · 명식 · 레비아탄 (Reminiscence · Threnodian · Leviathan)"
+    },
+    {
+     "t": 230,
+     "label": "시길룸 (Sigillum)"
+    }
+   ],
+   "description": "노도급\n00:00 크라운리스 (Crownless)\n00:06 악몽 · 크라운리스 (Nightmare · Crownless)\n00:10 천둥의 비늘 (Tempest Mephis)\n00:15 악몽 · 천둥의 비늘 (Nightmare · Tempest Mephis)\n00:23 뇌운의 비늘 (Thundering Mephis)\n00:31 악몽 · 뇌운의 비늘 (Nightmare · Thundering Mephis)\n00:36 지옥불 기사 (Inferno Rider)\n00:42 악몽 · 지옥불 기사 (Nightmare · Inferno Rider)\n00:57 폭주의 고릴라 (Feilian Beringal)\n01:01 악몽 · 폭주의 고릴라 (Nightmare · Feilian Beringal)\n01:11 애곡하는 아익"
+  },
+  "2LiS_k3qeas": {
+   "id": "2LiS_k3qeas",
+   "title": "[명조] 복링 (Buling) 스킬 이펙트",
+   "published": "2025-12-11",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "복링 (Buling)"
+    }
+   ],
+   "description": "00:00 복링 (Buling)\n\n* BGM : Good Afternoon, Honami - Wuthering Waves · YokoJZ\n\n#명조 #복링 #스킬 #이펙트 #WutheringWaves #Buling #Skill #Effect"
+  },
+  "EMVkhVtzc7g": {
+   "id": "EMVkhVtzc7g",
+   "title": "[명조] 치사 (Chisa) 스킬 이펙트",
+   "published": "2025-11-21",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "치사 (Chisa)"
+    }
+   ],
+   "description": "00:00 치사 (Chisa)\n\n* BGM : Splashing Summer & Laurel Nymph · Wuthering Waves\n\n#명조 #치사 #스킬 #이펙트 #WutheringWaves #Chisa #Skill #Effect"
+  },
+  "MePd21xRAs8": {
+   "id": "MePd21xRAs8",
+   "title": "[명조] 구원 (Qiuyuan) 스킬 이펙트",
+   "published": "2025-10-30",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "구원 (Qiuyuan)"
+    }
+   ],
+   "description": "00:00 구원 (Qiuyuan)\n\n* BGM : Where the Blade Never Sleeps (Instrumental) - Wuthering Waves\n\n#명조 #구원 #스킬 #이펙트 #WutheringWaves #Qiuyuan #Skill #Effect"
+  },
+  "cwg7S7mYxlU": {
+   "id": "cwg7S7mYxlU",
+   "title": "[명조] 갈브레나 (Galbrena) 스킬 이펙트",
+   "published": "2025-10-09",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "갈브레나 (Galbrena)"
+    }
+   ],
+   "description": "00:00 갈브레나 (Galbrena)\n\n* BGM : Eternity in a Breath (Instrumental) - Wuthering Waves\n\n#명조 #갈브레나 #스킬 #이펙트 #WutheringWaves #Galbrena #Skill #Effect"
+  },
+  "PW6K11hMJDk": {
+   "id": "PW6K11hMJDk",
+   "title": "[명조] 2.5버전 모든 캐릭터 스킬 이펙트 모음 (컷신 삭제)",
+   "published": "2025-10-02",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "회절 방랑자 (Spectro Rover)"
+    },
+    {
+     "t": 11,
+     "label": "인멸 방랑자 (Havoc Rover)"
+    },
+    {
+     "t": 25,
+     "label": "기류 방랑자 (Aero Rover)"
+    },
+    {
+     "t": 45,
+     "label": "치샤 (Chixia)"
+    },
+    {
+     "t": 59,
+     "label": "양양 (Yangyang)"
+    },
+    {
+     "t": 72,
+     "label": "설지 (Baizhi)"
+    },
+    {
+     "t": 84,
+     "label": "알토 (Aalto)"
+    },
+    {
+     "t": 97,
+     "label": "도기 (Taoqi)"
+    },
+    {
+     "t": 108,
+     "label": "모르테피 (Mortefi)"
+    },
+    {
+     "t": 121,
+     "label": "산화 (Sanhua)"
+    },
+    {
+     "t": 133,
+     "label": "단근 (Danjin)"
+    },
+    {
+     "t": 147,
+     "label": "연무 (Yuanwu)"
+    },
+    {
+     "t": 163,
+     "label": "유호 (Youhu)"
+    },
+    {
+     "t": 177,
+     "label": "루미 (Lumi)"
+    },
+    {
+     "t": 198,
+     "label": "앙코 (Encore)"
+    },
+    {
+     "t": 228,
+     "label": "벨리나 (Verina)"
+    },
+    {
+     "t": 244,
+     "label": "감심 (Jianxin)"
+    },
+    {
+     "t": 267,
+     "label": "능양 (Lingyang)"
+    },
+    {
+     "t": 287,
+     "label": "카카루 (Calcharo)"
+    },
+    {
+     "t": 309,
+     "label": "기염 (Jiyan)"
+    },
+    {
+     "t": 336,
+     "label": "음림 (Yinlin)"
+    },
+    {
+     "t": 357,
+     "label": "금희 (Jinhsi)"
+    },
+    {
+     "t": 389,
+     "label": "장리 (Changli)"
+    },
+    {
+     "t": 413,
+     "label": "절지 (Zhezhi)"
+    },
+    {
+     "t": 435,
+     "label": "상리요 (Xiangli Yao)"
+    },
+    {
+     "t": 456,
+     "label": "파수인 (The Shorekeeper)"
+    },
+    {
+     "t": 476,
+     "label": "카멜리아 (Camellya)"
+    },
+    {
+     "t": 506,
+     "label": "카를로타 (Carlotta)"
+    },
+    {
+     "t": 537,
+     "label": "로코코 (Roccia)"
+    },
+    {
+     "t": 565,
+     "label": "페비 (Phoebe)"
+    },
+    {
+     "t": 594,
+     "label": "브렌트 (Brant)"
+    },
+    {
+     "t": 616,
+     "label": "칸타렐라 (Cantarella)"
+    },
+    {
+     "t": 638,
+     "label": "젠니 (Zani)"
+    },
+    {
+     "t": 667,
+     "label": "샤콘 (Ciaccona)"
+    },
+    {
+     "t": 694,
+     "label": "카르티시아 (Cartethyia)"
+    },
+    {
+     "t": 732,
+     "label": "루파 (Lupa)"
+    },
+    {
+     "t": 768,
+     "label": "플로로 (Phrolova)"
+    }
+   ],
+   "description": "주인공\n00:00 회절 방랑자 (Spectro Rover)\n00:11 인멸 방랑자 (Havoc Rover)\n00:25 기류 방랑자 (Aero Rover)\n\n4성\n00:45 치샤 (Chixia)\n00:59 양양 (Yangyang)\n01:12 설지 (Baizhi)\n01:24 알토 (Aalto)\n01:37 도기 (Taoqi)\n01:48 모르테피 (Mortefi)\n02:01 산화 (Sanhua)\n02:13 단근 (Danjin)\n02:27 연무 (Yuanwu)\n02:43 유호 (Youhu)\n02:57 루미 (Lumi)\n\n5성 상시\n03:18 앙코 (Encore)\n03:48 벨리나 (Verina)\n04:04 감심 (Jianxin)\n04:27 능양 (Lingyang)\n04:47 카카루 (Calcharo)\n\n5성 픽업 ("
+  },
+  "adCs2-xb-aQ": {
+   "id": "adCs2-xb-aQ",
+   "title": "[명조] 유노 (Iuno) 스킬 이펙트",
+   "published": "2025-09-19",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "유노 (Iuno)"
+    }
+   ],
+   "description": "00:00 유노 (Iuno)\n\n* BGM : There's No Moonlight This Night (Instrumental) - Wuthering Waves\n\n#명조 #유노 #스킬 #이펙트 #WutheringWaves #Iuno #Skill #Effect"
+  },
+  "0BwU-kqRgWs": {
+   "id": "0BwU-kqRgWs",
+   "title": "[명조] 아우구스타 (Augusta) 스킬 이펙트",
+   "published": "2025-08-29",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "아우구스타 (Augusta)"
+    }
+   ],
+   "description": "00:00 아우구스타 (Augusta)\n\n* BGM : 인게임 배경음 녹음본 (곡 정보 없음)\n\n#명조 #아우구스타 #스킬 #이펙트 #WutheringWaves #Augusta #Skill #Effect"
+  },
+  "joscAE_tHrI": {
+   "id": "joscAE_tHrI",
+   "title": "[명조] 2.5버전 모든 캐릭터 스킬 이펙트 모음",
+   "published": "2025-08-04",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "회절 방랑자 (Spectro Rover)"
+    },
+    {
+     "t": 11,
+     "label": "인멸 방랑자 (Havoc Rover)"
+    },
+    {
+     "t": 25,
+     "label": "기류 방랑자 (Aero Rover)"
+    },
+    {
+     "t": 45,
+     "label": "치샤 (Chixia)"
+    },
+    {
+     "t": 59,
+     "label": "양양 (Yangyang)"
+    },
+    {
+     "t": 72,
+     "label": "설지 (Baizhi)"
+    },
+    {
+     "t": 84,
+     "label": "알토 (Aalto)"
+    },
+    {
+     "t": 97,
+     "label": "도기 (Taoqi)"
+    },
+    {
+     "t": 108,
+     "label": "모르테피 (Mortefi)"
+    },
+    {
+     "t": 121,
+     "label": "산화 (Sanhua)"
+    },
+    {
+     "t": 133,
+     "label": "단근 (Danjin)"
+    },
+    {
+     "t": 147,
+     "label": "연무 (Yuanwu)"
+    },
+    {
+     "t": 163,
+     "label": "유호 (Youhu)"
+    },
+    {
+     "t": 177,
+     "label": "루미 (Lumi)"
+    },
+    {
+     "t": 198,
+     "label": "앙코 (Encore)"
+    },
+    {
+     "t": 228,
+     "label": "벨리나 (Verina)"
+    },
+    {
+     "t": 244,
+     "label": "감심 (Jianxin)"
+    },
+    {
+     "t": 267,
+     "label": "능양 (Lingyang)"
+    },
+    {
+     "t": 287,
+     "label": "카카루 (Calcharo)"
+    },
+    {
+     "t": 309,
+     "label": "기염 (Jiyan)"
+    },
+    {
+     "t": 336,
+     "label": "음림 (Yinlin)"
+    },
+    {
+     "t": 357,
+     "label": "금희 (Jinhsi)"
+    },
+    {
+     "t": 389,
+     "label": "장리 (Changli)"
+    },
+    {
+     "t": 413,
+     "label": "절지 (Zhezhi)"
+    },
+    {
+     "t": 435,
+     "label": "상리요 (Xiangli Yao)"
+    },
+    {
+     "t": 456,
+     "label": "파수인 (The Shorekeeper)"
+    },
+    {
+     "t": 476,
+     "label": "카멜리아 (Camellya)"
+    },
+    {
+     "t": 506,
+     "label": "카를로타 (Carlotta)"
+    },
+    {
+     "t": 537,
+     "label": "로코코 (Roccia)"
+    },
+    {
+     "t": 565,
+     "label": "페비 (Phoebe)"
+    },
+    {
+     "t": 594,
+     "label": "브렌트 (Brant)"
+    },
+    {
+     "t": 616,
+     "label": "칸타렐라 (Cantarella)"
+    },
+    {
+     "t": 638,
+     "label": "젠니 (Zani)"
+    },
+    {
+     "t": 667,
+     "label": "샤콘 (Ciaccona)"
+    },
+    {
+     "t": 694,
+     "label": "카르티시아 (Cartethyia)"
+    },
+    {
+     "t": 732,
+     "label": "루파 (Lupa)"
+    },
+    {
+     "t": 768,
+     "label": "플로로 (Phrolova)"
+    }
+   ],
+   "description": "주인공\n00:00 회절 방랑자 (Spectro Rover)\n00:11 인멸 방랑자 (Havoc Rover)\n00:25 기류 방랑자 (Aero Rover)\n\n4성\n00:45 치샤 (Chixia)\n00:59 양양 (Yangyang)\n01:12 설지 (Baizhi)\n01:24 알토 (Aalto)\n01:37 도기 (Taoqi)\n01:48 모르테피 (Mortefi)\n02:01 산화 (Sanhua)\n02:13 단근 (Danjin)\n02:27 연무 (Yuanwu)\n02:43 유호 (Youhu)\n02:57 루미 (Lumi)\n\n5성 상시\n03:18 앙코 (Encore)\n03:48 벨리나 (Verina)\n04:04 감심 (Jianxin)\n04:27 능양 (Lingyang)\n04:47 카카루 (Calcharo)\n\n5성 픽업 ("
+  },
+  "RdEEqiz-5sw": {
+   "id": "RdEEqiz-5sw",
+   "title": "[명조] 2.3버전 모든 공명자 33명 성찰폭발 컷신 모음 : 꿈에 젖은 해저",
+   "published": "2025-05-26",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "방랑자 (남)"
+    },
+    {
+     "t": 13,
+     "label": "방랑자 (여)"
+    },
+    {
+     "t": 26,
+     "label": "치샤"
+    },
+    {
+     "t": 33,
+     "label": "양양"
+    },
+    {
+     "t": 39,
+     "label": "설지"
+    },
+    {
+     "t": 47,
+     "label": "알토"
+    },
+    {
+     "t": 53,
+     "label": "도기"
+    },
+    {
+     "t": 60,
+     "label": "모르테피"
+    },
+    {
+     "t": 68,
+     "label": "산화"
+    },
+    {
+     "t": 75,
+     "label": "단근"
+    },
+    {
+     "t": 82,
+     "label": "연무"
+    },
+    {
+     "t": 90,
+     "label": "유호"
+    },
+    {
+     "t": 98,
+     "label": "루미"
+    },
+    {
+     "t": 105,
+     "label": "앙코"
+    },
+    {
+     "t": 112,
+     "label": "벨리나"
+    },
+    {
+     "t": 120,
+     "label": "감심"
+    },
+    {
+     "t": 128,
+     "label": "능양"
+    },
+    {
+     "t": 137,
+     "label": "카카루"
+    },
+    {
+     "t": 145,
+     "label": "기염"
+    },
+    {
+     "t": 153,
+     "label": "음림"
+    },
+    {
+     "t": 159,
+     "label": "금희"
+    },
+    {
+     "t": 167,
+     "label": "장리"
+    },
+    {
+     "t": 173,
+     "label": "절지"
+    },
+    {
+     "t": 180,
+     "label": "상리요"
+    },
+    {
+     "t": 188,
+     "label": "파수인"
+    },
+    {
+     "t": 194,
+     "label": "카멜리아"
+    },
+    {
+     "t": 202,
+     "label": "카를로타"
+    },
+    {
+     "t": 210,
+     "label": "로코코"
+    },
+    {
+     "t": 219,
+     "label": "페비"
+    },
+    {
+     "t": 226,
+     "label": "브렌트"
+    },
+    {
+     "t": 233,
+     "label": "칸타렐라"
+    },
+    {
+     "t": 241,
+     "label": "젠니"
+    },
+    {
+     "t": 251,
+     "label": "샤콘"
+    }
+   ],
+   "description": "주인공\n00:00 방랑자 (남)\n00:13 방랑자 (여)\n\n4성\n00:26 치샤\n00:33 양양\n00:39 설지\n00:47 알토\n00:53 도기\n01:00 모르테피\n01:08 산화\n01:15 단근\n01:22 연무\n01:30 유호\n01:38 루미\n\n5성 상시\n01:45 앙코\n01:52 벨리나\n02:00 감심\n02:08 능양\n02:17 카카루\n\n5성 픽업\n02:25 기염\n02:33 음림\n02:39 금희\n02:47 장리\n02:53 절지\n03:00 상리요\n03:08 파수인\n03:14 카멜리아\n03:22 카를로타\n03:30 로코코\n03:39 페비\n03:46 브렌트\n03:53 칸타렐라\n04:01 젠니\n04:11 샤콘\n\n* BGM : Never-ending Night - Wuthering Waves\n\n방랑자의 대사는 회"
+  }
+ },
+ "include": "이펙트|스킬|컷신",
+ "game": "명조(Wuthering Waves) 캐릭터별 스킬 이펙트 모음. 챕터가 캐릭터 이름 '한국어 (English)'"
+}
