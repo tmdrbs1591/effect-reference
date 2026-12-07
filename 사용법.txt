@@ -15,11 +15,21 @@
        Codex       : npm install -g @openai/codex                            → codex 실행 후 로그인
        Gemini CLI  : npm install -g @google/gemini-cli                       → gemini 실행 후 로그인
      (Codex, Gemini 는 Node.js 가 필요해요: https://nodejs.org )
+   - Git (자동 업데이트용, 없어도 앱은 돼요) : https://git-scm.com/download/win  기본 설정 그대로 설치
 3. SETUP.bat 을 더블클릭해요. 바탕화면에 '이펙트 레퍼런스' 아이콘이 생겨요.
    (빠진 프로그램이 있으면 SETUP 이 알려줘요)
 
 ※ API 키는 필요 없어요. 내 Claude / Codex / Gemini 로그인으로 동작해요. (검색할 때마다 그 계정 사용량이 조금 들어요)
 ※ 압축 푼 폴더를 지우거나 옮기면 아이콘이 안 열려요. 옮겼다면 SETUP.bat 을 다시 실행하세요.
+
+
+■ 자동 업데이트
+- Git 이 설치돼 있으면 SETUP 이 이 폴더를 아래 저장소와 연결해요.
+    https://github.com/tmdrbs1591/effect-reference
+- 그 뒤로는 앱을 켤 때마다 최신 버전을 받아요. 앱을 켜 둔 사이에 새 버전이 나오면
+  오른쪽 아래에 '새 버전이 있어요' 가 뜨고, [지금 업데이트] 를 누르면 바로 적용돼요.
+- 검색 기록, 저장한 레퍼런스, API 키(.env)는 업데이트해도 그대로 남아요.
+- 처음에 Git 없이 설치했다면, Git 을 설치하고 SETUP.bat 을 한 번 더 실행하면 켜져요.
 
 
 ■ 사용
